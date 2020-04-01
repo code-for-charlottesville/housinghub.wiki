@@ -15,7 +15,8 @@
 | Attribute   |      Description      |  Type | Optional | Example Value |
 |----------|:-------------:|:------:|:-----------------:|:-------------:|
 | id |  Internal UUID for user | UUID | No | A3659CFF-B022-44E6-BC66-D54A05976BB5 | 
-| name | Full name of the landlord | String | No | Bob Landlord III |
+| first_name | First name of the landlord | String | No | Bob |
+| last_name | Last name of the landlord | String | No | Landlord |
 | phone_number | Phone number in format 1-xxx-xxx-xxxx | String | Yes, but must have either a phone or email | 1-434-555-1212 |
 | email_address | Email of the landlord in format foo@bar.com | String | Yes, but must have either a phone or email | foo@bar.com |
 | company | Where the landlord works | String | Yes | York Real Estate |
