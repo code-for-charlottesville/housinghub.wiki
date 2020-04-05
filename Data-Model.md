@@ -4,7 +4,6 @@
 |----------|:-------------:|:------:|:-----------------:|:-------------:|
 | id |  Internal UUID for user | UUID | No | A3659CFF-B022-44E6-BC66-D54A05976BB5 | 
 | username |    Username for user   |   String | No | foo@bar.com | 
-| salt |    Random salt   |   String | No | asdasdfsdafsadfsadf | 
 | password_hash | Salted and hashed user password | String | No |  $p5k2$$salt$syOsb4o36zs2I2yEM4m32Ems9AWRIoOR |
 | role | Users role. One of NAVIGATOR, LANDLORD, ADMIN | String | No | NAVIGATOR |
 | role_id | Navigator or Landlord ID | UUID | No | A3659CFF-B022-44E6-BC66-D54A05976BB5 |
