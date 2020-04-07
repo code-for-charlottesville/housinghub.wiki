@@ -11,6 +11,7 @@ git clone git@github.com:code-for-charlottesville/housinghub.git
 cd housinghub
 tilt up
 ```
+Once ready your local environment will be ready at http://localhost:3000
 
 Once you have the local environment running, any changes you make to the code on your local machine will be automatically synced to the docker containers managed by tilt. You can make changes in the editor/IDE of your choice and see them reflected instantly.
 
