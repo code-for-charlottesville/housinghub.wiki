@@ -1,6 +1,3 @@
-<div class="page">  
-Emerson's Notes: Session Online 8 HousingHub Project - defining methodology for work coming and discussion & Demos backend and frontend  
-
 # Project Overview:  
 
 [GitHub Project Board](https://github.com/code-for-charlottesville/housinghub/projects/1)  
