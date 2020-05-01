@@ -70,9 +70,9 @@ flask -> Blueprint
 
 ![images/5-5.png](./images/5-5.png)  
 
-![images/5-6.png](./images\5-6.png)  
+![images/5-6.png](./images/5-6.png)  
 
-![images/5-7.png](./images\5-7.png)  
+![images/5-7.png](./images/5-7.png)  
 
 #### Services for modularizing common functionality like data base interaction, authentication, container, etc :  
 
