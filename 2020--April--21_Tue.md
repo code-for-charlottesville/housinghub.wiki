@@ -60,15 +60,15 @@ flask -> Blueprint
 
 #### Serializing and deserializing Python Dictionaries with _`marshmallow`_:  
 
-![images\5-3.png](images\5-3.png)  
+![https://github.com/code-for-charlottesville/housinghub/wiki/images/5-3.png](images\5-3.png)  
 
-![images\5-4.png](images\5-4.png)  
+![images\5-4.png](images/5-4.png)  
 
 #### `API` `Spec` library to autogenerate Swager stuff  
 
 #### Autogenerate `marshmallow` from SQL using `SQLAlchemyAutoSchema`  
 
-![images\5-5.png](images\5-5.png)  
+![images\5-5.png](./images/5-5.png)  
 
 ![images\5-6.png](images\5-6.png)  
 
