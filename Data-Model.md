@@ -73,5 +73,6 @@ TODO
 | entity_type | Entity type which this note is attached to. One of: LANDLORD, USER, PROPERTY | String | No | PROPERTY |
 | entity_id | ID of the entity which this note is attached to | UUID | No | A8CB2BD1-2785-4A62-8841-C8E4D039B640 |
 | created_by | ID of the user who created the note | UUID | No | A8CB2BD1-2785-4A62-8841-C8E4D039B640 |
+| content | Content of the note | String | Yes | This is my note |
 | private | Whether this note is private and only visible to the creator and admin | Boolean | No | No |
-| create_at | Timestamp when the note was created | Timestamp | No | 03/01/2020T0000000Z |
+| created_at | Timestamp when the note was created | Timestamp | No | 03/01/2020T0000000Z |
